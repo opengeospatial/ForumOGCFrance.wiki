@@ -8,7 +8,7 @@ Les différentes communautés (recherche, normalisation, industriels et entrepre
 
 # Prochaine édition
 
-## Le FAIR data en appui à la compréhension de la Terre et de son environnement
+## 9ème édition : Le FAIR data en appui à la compréhension de la Terre et de son environnement
 
 Le forum OGC France et la commission nationale de l’information géographique et spatiale de l’AFNOR ont le plaisir de vous annoncer la 9e édition de la Journée Interopérabilité et Innovation (J2I).
 
@@ -21,7 +21,7 @@ Au programme : des présentations, des retours d’expérience, des ateliers sur
 
 # Dernière édition en date
 
-## Convergence SIG-BIM
+## 8ème édition : Convergence SIG-BIM
 
 La 8e édition de la Journée Interopérabilité et Innovation a eu pour thème la convergence SIG-BIM
 
