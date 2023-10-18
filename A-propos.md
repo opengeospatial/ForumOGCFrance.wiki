@@ -4,10 +4,16 @@ Il regroupe les membres de l’OGC actifs en France, adhérents français ou fil
 
 Entre autres objectifs, le Forum français de l’OGC s’attache à :
 
-promouvoir l’interopérabilité en France,
-offrir une plate-forme d’échanges et de réflexion,
-créer une synergie des communautés d’acteurs publics et privés,
-organiser des rencontres et événements réguliers (en Novembre 2017, 8 ème Journée Interopérabilité et Innovation (J2I)),
-développer la participation française dans les instances OGC,
-veiller à ce que les besoins spécifiques exprimés en France soient intégrés au processus d’élaboration des standards internationaux OGC.
+- promouvoir l’interopérabilité en France,
+
+- offrir une plate-forme d’échanges et de réflexion,
+
+- créer une synergie des communautés d’acteurs publics et privés,
+
+- organiser des rencontres et événements réguliers (en Novembre 2017, 8 ème Journée Interopérabilité et Innovation (J2I)),
+
+- développer la participation française dans les instances OGC,
+
+- veiller à ce que les besoins spécifiques exprimés en France soient intégrés au processus d’élaboration des standards internationaux OGC.
+
 L’Open Geospatial Consortium, Inc. est un consortium international qui rassemble près de 500 entreprises, agences gouvernementales et universités collaborant au développement de spécifications. Les « spécifications OpenGIS® » garantissent l’interopérabilité des contenus, des services et des échanges dans le domaine de l’information géographique. Elles permettent aux développeurs de réaliser des systèmes et des services d’informations complexes rendant l’information géographique accessible à tous et utilisable par tout type d’applications.
