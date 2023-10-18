@@ -6,7 +6,8 @@ Cette page recense des standards et modèles de données ayant des co-auteurs fr
 
 # GeoSciML
 
+# WaterML2
+
 # GroundWaterML2
 
-# CityGML
 
