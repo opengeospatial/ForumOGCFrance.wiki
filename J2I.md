@@ -19,7 +19,7 @@ A ce titre, cette édition est organisée conjointement avec l'Infrastructure de
 Au programme : des présentations, des retours d’expérience, des ateliers sur l'application des standards et bonnes pratiques de l'interopérabilité (OGC, ISO, ...) en appui à des données et services F.A.I.R. Avec des exemple pris dans le domaine de la recherche, de l'enseignement, de la normalisation et des applications métiers (climat, biodiversité, océanographie, hydrographie, ...)
 
 
-# Dernière édition en date
+# Edition précédente
 
 ## 8ème édition : Convergence SIG-BIM
 
