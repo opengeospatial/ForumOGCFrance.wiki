@@ -6,6 +6,7 @@ Il met également en valeur l'implication des membres français pour donner un p
 
 Vous y trouverez les sections suivantes : 
 
+- [OGC & Forum OGC France](A-propos) : des informations sur l'OGC et le Forum OGC France,
 - [Journée Interopérabilité & Innovation (J2I)](J2I) : tout à propos de cet événement organisé par le Forum OGC France,
 - [Membres et experts français](membres) : des organisations françaises membres de l'OGC et leurs experts,
 - [Partenaires](partenaires) : des projets, initiatives qui misent sur les standards OGC pour l'interopérabilité,
