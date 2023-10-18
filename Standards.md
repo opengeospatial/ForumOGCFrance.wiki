@@ -1,4 +1,4 @@
-Cette page recense des standards et modèles de données ayant des co-auteurs français.
+Cette page recense des standards et modèles de données ayant parmi leurs co-auteurs des membres ou experts français.
 
 # Observations, Measurements and Samples
 
