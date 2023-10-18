@@ -1,13 +1,13 @@
 # Sommaire
 
-- ## [Accueil](home)
+- ### [Accueil](home)
 
-- ## [Journée Interopérabilité & Innovation (J2I)](J2I)
+- ### [Journée Interopérabilité & Innovation (J2I)](J2I)
 
-- [Liste des membres français](membres)
+- ### [Liste des membres français](membres)
 
-- [Partenaires](partenaires)
+- ### [Partenaires](partenaires)
 
-- [Standards et modèles "à la française"](standards)
+- ### [Standards et modèles "à la française"](standards)
 
-- [Vitrine](vitrine)
+- ### [Vitrine](vitrine)
