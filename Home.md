@@ -4,8 +4,8 @@ Ce wiki rassemble des informations relatives à l'utilisation / mise en oeuvre d
 
 Vous y trouverez les sections suivantes : 
 
-- Journée Interopérabilité & Innovation (J2I) : tout à propos de cet événement organisé par le Forum OGC France,
-- Liste des membres : la liste des membres français de l'OGC (rempli sur la base du volontariat),
-- Standards "pour la France" : des standards ou modèles de données auxquels des membres français ont contribué,
-- APIs en ligne : des services et APIs accessibles s'appuyant sur des standards OGC,
+- [Journée Interopérabilité & Innovation (J2I)](J2I) : tout à propos de cet événement organisé par le Forum OGC France,
+- [Liste des membres](membres) : la liste des membres français de l'OGC (rempli sur la base du volontariat),
+- [Standards et modèles "à la française"](standards) : des standards ou modèles de données auxquels des membres français ont contribué,
+- [Vitrine](vitrine) : des mises en oeuvre de standards OGC, que ce soit des portails, APIs, catalogues ou toute autre réalisation
 - ...
