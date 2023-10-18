@@ -9,6 +9,7 @@ Vous y trouverez les sections suivantes :
 - [Journée Interopérabilité & Innovation (J2I)](J2I) : tout à propos de cet événement organisé par le Forum OGC France,
 - [Membres et experts français](membres) : des organisations membres et experts français de l'OGC,
 - [Partenaires](partenaires) : des projets, initiatives qui misent sur les standards OGC pour l'interopérabilité,
+- [Evenements partenaires](Evenements-partenaires) : des événements organisés par des partenaires dans lesquels il est question de standards OGC,
 - [Standards et modèles "à la française"](standards) : des standards ou modèles de données auxquels des membres français ont contribué,
 - [Vitrine](vitrine) : des mises en oeuvre de standards OGC, que ce soit des portails, APIs, catalogues ou toute autre réalisation,
 - ...
