@@ -1,8 +1,6 @@
-Cette page propose une liste non-exhaustive de projets, groupements ou initiatives qui misent sur les standards de l'OGC pour la mise en oeuvre opérationnelle de l'interopérabilité.
+Cette page propose une liste non-exhaustive d'associations, Infrastructures de Recherche ou encore projets qui contribuent et/ou misent sur les standards de l'OGC pour la mise en oeuvre opérationnelle de l'interopérabilité.
 
 # AFNOR
-
-# CNIG
 
 # Data Terra
 
