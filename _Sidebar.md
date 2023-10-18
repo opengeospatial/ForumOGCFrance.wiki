@@ -3,4 +3,4 @@
 - [Journée Interopérabilité & Innovation (J2I)](J2I)
 - [Liste des membres français](membres)
 - [Standards et modèles](standards)
-- [Réalisations](implementations)
+- [Vitrine](vitrine)
