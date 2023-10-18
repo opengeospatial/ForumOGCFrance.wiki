@@ -2,23 +2,23 @@ Cette page recense des standards et modèles de données OGC ayant parmi leurs c
 
 # En cours
 
-## Geotech IE
+### Geotech IE
 
-## Water Quality IE
+### Water Quality IE
 
 
 # Réalisations
 
-## Observations, Measurements and Samples
+### Observations, Measurements and Samples
 
-## SensorThingsAPI
+### SensorThingsAPI
 
-## GeoSciML
+### GeoSciML
 
-## WaterML2
+### WaterML2
 
-# GroundWaterML2
+### GroundWaterML2
 
-# Borehole IE
+### Borehole IE
 
 
