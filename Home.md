@@ -11,6 +11,6 @@ Vous y trouverez les sections suivantes :
 - [Membres et experts français](Membres) : des organisations françaises membres de l'OGC et leurs experts,
 - [Partenaires](Partenaires) : des projets, initiatives qui misent sur les standards OGC pour l'interopérabilité,
 - [Evenements partenaires](Evenements-partenaires) : des événements organisés par des partenaires dans lesquels il est question de standards OGC,
-- [Standards et modèles "à la française"](Standards) : des standards ou modèles de données auxquels des membres français ont contribué,
+- [Standards et modèles "à la française"](Standards) : des standards, modèles de données ou activité de standardisation auxquels des membres français ont contribué,
 - [Vitrine](Vitrine) : des mises en oeuvre de standards OGC, que ce soit des portails, APIs, catalogues ou toute autre réalisation,
 - ...
