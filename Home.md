@@ -2,7 +2,7 @@
 
 Ce wiki rassemble des informations relatives à l'utilisation / mise en oeuvre des standards OGC en France et/ou par des Français.
 
-Il met également en valeur l'implication des membres français dans la définition de standards et modèles de données OGC.
+Il met également l'implication des membres français pour donner un petit "je ne sais quoi" aux standards OGC.
 
 Vous y trouverez les sections suivantes : 
 
