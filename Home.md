@@ -1,4 +1,4 @@
-# Bienvenue sur le wiki du ForumOGCFrance
+# Bienvenue sur le wiki du Forum OGC France
 
 Ce wiki rassemble des informations relatives à l'utilisation / mise en oeuvre des standards OGC en France et/ou par des Français.
 
