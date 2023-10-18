@@ -1,4 +1,4 @@
-# A propos
+# Journée Intéropérabilité et Innovation (J2I)
 
 Co-organisée par le Forum Français de l’OGC, la Commission nationale de l’information géographique et spatiale de l’AFNOR , la Journée Interopérabilité et Innovation (J2I)  est l'occasion de réunir la communauté géospatiale française et ses différents acteurs autour d'une thématique de pointe ou d'une problématique particulière. 
 
