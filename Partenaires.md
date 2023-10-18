@@ -2,8 +2,6 @@ Cette page propose une liste non-exhaustive de projets, groupements ou initiativ
 
 # Data Terra
 
-# Gaia Data
-
 # Pole INSIDE
 
 # Projet MINnD
