@@ -6,4 +6,5 @@
 - #### [Partenaires](Partenaires)
 - #### [Evenements partenaires](Evenements-partenaires)
 - #### [Standards et modèles "à la française"](Standards)
+- #### [Projets et initiatives](Projets-initiatives)
 - #### [Vitrine](Vitrine)
