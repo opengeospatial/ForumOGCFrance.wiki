@@ -27,4 +27,4 @@ La 8e édition de la Journée Interopérabilité et Innovation a eu pour thème 
 
 Le BIM devient incontournable dans le domaine du bâtiment et est un outil puissant pour l'aménagement du territoire et l’urbanisme ; de plus en plus d’acteurs de l’information géographique s’intéressent à ce sujet et aux adhérences entre les deux communautés. Dans ce cadre, il a été choisi de consacrer une journée à la convergence GIS-BIM, c’est-à-dire entre le monde du géospatial et celui du bâtiment.
 
-Cette journée a été organisée avec le partenariat du projet national MINnD.
+Cette journée a été organisée avec le partenariat du [Projet National MINnD](https://minnd.fr/).
