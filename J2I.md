@@ -8,14 +8,23 @@ Les différentes communautés (recherche, normalisation, industriels et entrepre
 
 # Prochaine édition
 
-## Le FAIR data en appui à la compréhension de la Terre et de son environnement, en partenariat avec l'IR Data Terra et le projet Gaia Data
+## Le FAIR data en appui à la compréhension de la Terre et de son environnement
 
+Le forum OGC France et la commission nationale de l’information géographique et spatiale de l’AFNOR ont le plaisir de vous annoncer la 9e édition de la Journée Interopérabilité et Innovation (J2I).
+
+Elle se tiendra à l'Université Gustave Eiffel à Marne-La-Vallée, le **Mardi 23 Janvier 2024**, sur le thème : **F.A.I.R. (Findable Accessible Interoperable Reusable) et normalisation**.
+
+A ce titre, cette édition est organisée conjointement avec l'Infrastructure de Recherche nationale [Data Terra](https://urldefense.com/v3/__https:/www.data-terra.org/__;!!KbSiYrE!hCFNQJGhtN2cufKd2FUGmTuMzG-bUOOtFaucY_prH8A5MQmUzMwVVtblHfbQDQPGPedg9tn8J5aDjUd9PDM5ZifTa6Ob$) et le projet [GAIA Data](https://urldefense.com/v3/__https:/www.gaia-data.org/__;!!KbSiYrE!hCFNQJGhtN2cufKd2FUGmTuMzG-bUOOtFaucY_prH8A5MQmUzMwVVtblHfbQDQPGPedg9tn8J5aDjUd9PDM5ZvC9GpDW$).
+
+Au programme : des présentations, des retours d’expérience, des ateliers sur l'application des standards et bonnes pratiques de l'interopérabilité (OGC, ISO, ...) en appui à des données et services F.A.I.R. Avec des exemple pris dans le domaine de la recherche, de l'enseignement, de la normalisation et des applications métiers (climat, biodiversité, océanographie, hydrographie, ...)
 
 
 # Dernière édition en date
 
-## Convergence GIS-BIM, en partenariat avec le projet national MINnD
+## Convergence SIG-BIM
 
-La 8e édition de la Journée Interopérabilité et Innovation, co-organisée par le Forum Français de l’OGC, la Commission de Normalisation de l’Information Géographique et Spatiale de l’AFNOR se tiendra à Marne-la-Vallée le 7 Novembre 2017.
+La 8e édition de la Journée Interopérabilité et Innovation a eu pour thème la convergence SIG-BIM
 
 Le BIM devient incontournable dans le domaine du bâtiment et est un outil puissant pour l'aménagement du territoire et l’urbanisme ; de plus en plus d’acteurs de l’information géographique s’intéressent à ce sujet et aux adhérences entre les deux communautés. Dans ce cadre, il a été choisi de consacrer une journée à la convergence GIS-BIM, c’est-à-dire entre le monde du géospatial et celui du bâtiment.
+
+Cette journée a été organisée avec le partenariat du projet national MINnD.
