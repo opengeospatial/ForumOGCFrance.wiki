@@ -4,8 +4,7 @@ Ils mouillent le maillot pour l'interopérabilités des données et services : u
 - Sylvain Grellet - [Observations, Measurements, and Samples SWG](https://portal.ogc.org/?m=projects&a=view&project_id=292) co-chair
 - Mickaël Beaufils - [Geoscience DWG](https://portal.ogc.org/?m=projects&a=view&project_id=539) chair
 
-# ![image](https://github.com/opengeospatial/ForumOGCFrance/assets/17067226/a035e546-2b92-4d73-be04-45d92862d65e)
-https://www.ign.fr/
+# <img src="https://fr.wikipedia.org/wiki/Institut_national_de_l%27information_g%C3%A9ographique_et_foresti%C3%A8re#/media/Fichier:IGN_logo_2012.svg" height="90"/>
 
 - Dimitri Sarafinof - [Urban Digital Twins DWG](https://portal.ogc.org/?m=projects&a=view&project_id=455) co-chair
 - Marie Lambois
