@@ -1,6 +1,6 @@
 Ils mouillent le maillot pour l'interopérabilités des données et services : une liste non exhaustive des organisations membres françaises et de leurs experts.
 
-# ![image](https://github.com/opengeospatial/ForumOGCFrance/assets/17067226/c958a61c-c892-4235-ad62-ffb674a19340)
+# <img src="http://www.opengeospatial.org/pub/www/files/OGC_Logo_2D_Blue_x_0_0.png" height="90"/>
 - Sylvain Grellet - [Observations, Measurements, and Samples SWG](https://portal.ogc.org/?m=projects&a=view&project_id=292) co-chair
 - Mickaël Beaufils - [Geoscience DWG](https://portal.ogc.org/?m=projects&a=view&project_id=539) chair
 
