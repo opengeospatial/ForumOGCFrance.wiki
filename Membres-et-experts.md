@@ -1,6 +1,6 @@
 Ils mouillent le maillot pour l'interopérabilités des données et services : une liste non exhaustive des organisations membres françaises et de leurs experts.
 
-# BRGM
+# ![image](https://github.com/opengeospatial/ForumOGCFrance/assets/17067226/c958a61c-c892-4235-ad62-ffb674a19340)
 ![image](https://github.com/opengeospatial/ForumOGCFrance/assets/17067226/c958a61c-c892-4235-ad62-ffb674a19340)
 https://www.brgm.fr/fr
 
