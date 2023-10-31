@@ -2,29 +2,33 @@ Cette page recense des standards et modèles de données OGC ayant parmi leurs c
 
 # Actions en cours
 
-### Geotech IE
+#### Geotech IE
 https://github.com/opengeospatial/Geotech
 
-### Water Quality IE
+#### Water Quality IE
 https://github.com/opengeospatial/WaterQualityIE
 
 # Actions finalisées
 
-### Observations, Measurements and Samples (ISO19156 v2)
+### Standards
+
+#### Observations, Measurements and Samples (ISO19156 v2)
 https://www.ogc.org/standard/om/
 
-### SensorThingsAPI (v1.1)
+#### SensorThingsAPI (v1.1)
 https://www.ogc.org/standard/sensorthings/
 
-### GeoSciML (v4)
+#### GeoSciML (v4)
 https://www.ogc.org/standard/geosciml/
 
-### WaterML2
+#### WaterML2
 https://www.ogc.org/standard/waterml/
 
-### GroundWaterML2
+#### GroundWaterML2
 https://www.ogc.org/standard/gwml2/
 
-### Borehole IE
+### Tests d'interopérabilité
+
+#### Borehole IE
 https://github.com/opengeospatial/boreholeie
 
