@@ -8,7 +8,7 @@ Vous y trouverez les sections suivantes :
 
 - [OGC & Forum OGC France](A-propos) : des informations sur l'OGC et le Forum OGC France,
 - [Journée Interopérabilité & Innovation (J2I)](J2I) : tout à propos de cet événement organisé par le Forum OGC France,
-- [Membres et experts français](Membres) : des organisations françaises membres de l'OGC et leurs experts,
+- [Membres et experts français](Membres-et-experts) : des organisations françaises membres de l'OGC et leurs experts,
 - [Partenaires](Partenaires) : des projets, initiatives qui misent sur les standards OGC pour l'interopérabilité,
 - [Evenements partenaires](Evenements-partenaires) : des événements organisés par des partenaires dans lesquels il est question de standards OGC,
 - [Standards et modèles "à la française"](Standards) : des standards, modèles de données ou activité de standardisation auxquels des membres français ont contribué,
