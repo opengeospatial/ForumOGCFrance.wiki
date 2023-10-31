@@ -1,8 +1,8 @@
 # Bienvenue sur le wiki du Forum OGC France
 
-Ce wiki rassemble des informations relatives à l'utilisation / mise en oeuvre des standards OGC en France et/ou par des Français.
+Ce wiki rassemble des informations relatives à l'utilisation / mise en œuvre des standards OGC en France et/ou par des Français.
 
-Il met également en valeur l'implication des membres français pour donner un petit "je ne sais quoi" aux standards OGC.
+Il met également en valeur l'implication des membres français qui œuvrent pour donner un petit "je ne sais quoi" aux standards OGC.
 
 Vous y trouverez les sections suivantes : 
 
