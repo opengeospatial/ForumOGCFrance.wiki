@@ -13,22 +13,27 @@ https://github.com/opengeospatial/WaterQualityIE
 ### Standards
 
 #### Observations, Measurements and Samples (ISO19156 v2)
-https://www.ogc.org/standard/om/
+- https://www.ogc.org/standard/om/
 
 #### SensorThingsAPI (v1.1)
-https://www.ogc.org/standard/sensorthings/
+- https://www.ogc.org/standard/sensorthings/
 
 #### GeoSciML (v4)
-https://www.ogc.org/standard/geosciml/
+- https://www.ogc.org/standard/geosciml/
 
 #### WaterML2
-https://www.ogc.org/standard/waterml/
+- https://www.ogc.org/standard/waterml/
 
 #### GroundWaterML2
-https://www.ogc.org/standard/gwml2/
+- https://www.ogc.org/standard/gwml2/
 
 ### Tests d'interopérabilité
 
 #### Borehole IE
-https://github.com/opengeospatial/boreholeie
+- https://github.com/opengeospatial/boreholeie
 
+#### ELFIE
+- https://opengeospatial.github.io/ELFIE/
+
+#### SELFIE
+- https://github.com/opengeospatial/SELFIE
