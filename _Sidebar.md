@@ -2,6 +2,7 @@
 - #### [Accueil](home)
 - #### [OGC & Forum OGC France](A-propos)
 - #### [Journée Interopérabilité & Innovation (J2I)](J2I)
+- ##### [J2I 2024 - la 9ème édition](J2I-2024)
 - #### [Membres et experts français](Membres-et-experts)
 - #### [Partenaires](Partenaires)
 - #### [Evenements partenaires](Evenements-partenaires)
