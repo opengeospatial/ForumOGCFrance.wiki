@@ -16,7 +16,9 @@ Elle se tiendra à l'Université Gustave Eiffel à Marne-La-Vallée, le **Mardi 
 
 A ce titre, cette édition est organisée conjointement avec l'Infrastructure de Recherche nationale [Data Terra](https://urldefense.com/v3/__https:/www.data-terra.org/__;!!KbSiYrE!hCFNQJGhtN2cufKd2FUGmTuMzG-bUOOtFaucY_prH8A5MQmUzMwVVtblHfbQDQPGPedg9tn8J5aDjUd9PDM5ZifTa6Ob$) et le projet [GAIA Data](https://urldefense.com/v3/__https:/www.gaia-data.org/__;!!KbSiYrE!hCFNQJGhtN2cufKd2FUGmTuMzG-bUOOtFaucY_prH8A5MQmUzMwVVtblHfbQDQPGPedg9tn8J5aDjUd9PDM5ZvC9GpDW$).
 
-Au programme : des présentations, des retours d’expérience, des ateliers sur l'application des standards et bonnes pratiques de l'interopérabilité (OGC, ISO, ...) en appui à des données et services F.A.I.R. Avec des exemple pris dans le domaine de la recherche, de l'enseignement, de la normalisation et des applications métiers (climat, biodiversité, océanographie, hydrographie, ...)
+Au programme : des présentations, des retours d’expérience, des ateliers sur l'application des standards et bonnes pratiques de l'interopérabilité (OGC, ISO, ...) en appui à des données et services F.A.I.R. Avec des exemple pris dans le domaine de la recherche, de l'enseignement, de la normalisation et des applications métiers (climat, biodiversité, océanographie, hydrographie, ...).
+
+Plus d'information sur la [page dédiée](J2I-2024) à l'événement!
 
 
 # Edition précédente
