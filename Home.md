@@ -15,4 +15,4 @@ Vous y trouverez les sections suivantes :
 - [Vitrine](Vitrine) : des mises en oeuvre de standards OGC, que ce soit des portails, APIs, catalogues ou toute autre réalisation,
 - ...
 
-Et si vous venez pour la J2I 2024, c'est par ici que ça se passe : https://github.com/opengeospatial/ForumOGCFrance/wiki/J2I-2024
+Et si vous venez pour la J2I 2024, c'est par ici que ça se passe : [J2I 2024](J2I-2024)
