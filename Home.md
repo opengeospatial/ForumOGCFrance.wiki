@@ -14,3 +14,5 @@ Vous y trouverez les sections suivantes :
 - [Standards et modèles "à la française"](Standards) : des standards, modèles de données ou activité de standardisation auxquels des membres français ont contribué,
 - [Vitrine](Vitrine) : des mises en oeuvre de standards OGC, que ce soit des portails, APIs, catalogues ou toute autre réalisation,
 - ...
+
+Et si vous venez pour la J2I 2024, c'est par ici que ça se passe : https://github.com/opengeospatial/ForumOGCFrance/wiki/J2I-2024
