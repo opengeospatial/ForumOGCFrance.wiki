@@ -4,6 +4,9 @@ Ils mouillent le maillot pour l'interopérabilités des données et services : u
 
 - Mickaël Beaufils - [Geoscience DWG](https://portal.ogc.org/?m=projects&a=view&project_id=539) chair
 - Sylvain Grellet - [Observations, Measurements, and Samples SWG](https://portal.ogc.org/?m=projects&a=view&project_id=292) co-chair
+- Hélène Bressan
+- Tendry Randriamalala
+- Corentin Follenfant
 
 # <img src="https://www.afigeo.asso.fr/wp-content/uploads/2020/11/27/ign-898x460.png" alt="IGN" height="90"/>
 
